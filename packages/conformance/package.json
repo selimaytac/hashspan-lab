@@ -12,6 +12,6 @@
     "@hashspan/core": "1.0.0-rc.0"
   },
   "devDependencies": {
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   }
 }
